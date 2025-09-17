@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h2>{{ org.name }}</h2>
+  <p><strong>College:</strong> {{ org.college }}</p>
+  <p><strong>Description:</strong></p>
+  <p>{{ org.description }}</p>
+  <a href="{% url 'org_list' %}">Back to list</a>
+{% endblock %}
